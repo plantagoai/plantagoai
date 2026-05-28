@@ -33,6 +33,7 @@
   |---|---|---|
   | 🗣️ **Your Voice** | community governance | one person, one verified vote |
   | 💎 **Your Share** | pooled community funds | one person, one verified share |
+  | 🛒 **Your Market** | collective purchasing | community-scale leverage |
 
   ---
 
